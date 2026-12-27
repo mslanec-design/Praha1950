@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://praha1950.cz/sitemap.xml
